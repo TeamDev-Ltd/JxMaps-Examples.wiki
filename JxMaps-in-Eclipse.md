@@ -1,4 +1,4 @@
-# JxBrowser in Eclipse
+# JxMaps in Eclipse
 
 1. Run Eclipse and select a workspace:
 __![](https://storage.googleapis.com/cloud.teamdev.com/images/jxmaps/eclipse/eclipse1.png)__
