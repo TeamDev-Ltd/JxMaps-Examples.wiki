@@ -127,4 +127,4 @@ public class HelloWorld extends MapView {
 ## 6. Run the Program
 Compile and run HelloWorld program. You will see the following window:
 
-![](https://console.cloud.google.com/m/cloudstorage/b/cloud.teamdev.com/o/images/jxmaps/quickstart/image00.png)
+![](https://storage.googleapis.com/cloud.teamdev.com/images/jxmaps/quickstart/image00.png)
