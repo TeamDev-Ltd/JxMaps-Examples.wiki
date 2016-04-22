@@ -1,5 +1,4 @@
-# Licensing
-_Modified on: Wed, 17 Feb, 2016_
+# Licensing  
 
 The JxMaps library requires a valid licence file for operations. You can [request](http://www.teamdev.com/jxmaps#evaluate) a free fully-functional 30-days evaluation licence, or [purchase](http://www.teamdev.com/jxmaps#licensing-pricing) a commercial licence of JxMaps.  
 JxMaps library use is governed by [JxMaps Product Licence Agreement](https://www.teamdev.com/jxmaps-licence-agreement).
