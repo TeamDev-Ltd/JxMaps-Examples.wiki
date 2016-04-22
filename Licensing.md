@@ -19,6 +19,7 @@ Gives you unlimited number of developer licences for your company for any number
 
 ## Licence Installation Instruction
 When you acquire the evaluation or commercial licence, we will send you a licence.jar file. To start the evaluation or continue development with JxMaps, you need to include this licence.jar into your application class path.  
+ 
 If you have the development licence, you may use the licence.jar file for distribution of our library as part of your application.  
 
 ## Printing Licence Information
