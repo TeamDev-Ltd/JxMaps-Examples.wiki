@@ -1,2 +1,3 @@
 JxBrowser is based on the open source [Chromium project] (http://www.chromium.org/Home), that includes source code and libraries written by developers in the Chromium community. The project also includes a number of open source third-party libraries.  
+
 The [following spreadsheet] (https://docs.google.com/spreadsheets/d/115yMnU0h082yEMbXWiQ5Mgx4Y6-U9PDr8fLZ6QH0sC4/edit#gid=1880239935) gives a list of all Chromium components used by JxMaps, the associated licences, and the summary of permissions these licences grant.
