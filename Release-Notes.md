@@ -1,3 +1,4 @@
+# Introducing JxMaps 1.0!
 Working with Java-native integration, we receive lots questions about embedding Google Maps into Java desktop applications. After some experiments with our integration libraries, we realized, that this functionality is important enough to have a library of its own, and created [JxMaps](https://www.teamdev.com/jxmaps).
 
 JxMaps is a Chromium-based cross-desktop library that provides a MapView Java Swing component, allowing to display Google Maps inside a Java application. 
