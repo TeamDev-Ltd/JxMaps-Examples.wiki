@@ -1,4 +1,4 @@
-JxMaps runs on Windows, Linux, and Mac OS X platforms, both 32- and 64-bit 
+JxMaps runs on Windows, Linux, and Mac OS X platforms, both 32- and 64-bit.
 
 ## Windows
 
