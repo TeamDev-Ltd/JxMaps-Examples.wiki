@@ -9,9 +9,7 @@
 ![](https://storage.googleapis.com/cloud.teamdev.com/images/jxmaps/netbeans/netbeans4.png)
 4. Create HelloWorld class:
 ![](https://storage.googleapis.com/cloud.teamdev.com/images/jxmaps/netbeans/netbeans5.png)
-
 HelloWorld source code:
-
 ```java
 import com.teamdev.jxmaps.*;
 import com.teamdev.jxmaps.swing.MapView;
@@ -66,6 +64,6 @@ public class HelloWorld extends MapView {
     }
 }
 ``````````````````
-5. Run HelloWorld program:
+Run HelloWorld program:
 ![](https://storage.googleapis.com/cloud.teamdev.com/images/jxmaps/netbeans/netbeans55.png)
 ![](https://storage.googleapis.com/cloud.teamdev.com/images/jxmaps/netbeans/netbeans6.png)
