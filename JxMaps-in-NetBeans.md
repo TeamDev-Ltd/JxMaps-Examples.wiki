@@ -1,4 +1,4 @@
-# JxBrowser in NetBeans
+# JxMaps in NetBeans
 
 1. Run NetBeans and create a new Java project:
 ![](https://storage.googleapis.com/cloud.teamdev.com/images/jxmaps/netbeans/netbeans1.png)
